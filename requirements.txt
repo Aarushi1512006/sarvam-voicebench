@@ -1,0 +1,6 @@
+sarvamai
+numpy
+soundfile
+jiwer
+pandas
+streamlit

@@ -1,6 +1,8 @@
-sarvamai
+sarvamai==0.1.54a1
 numpy
 soundfile
 jiwer
 pandas
 streamlit
+python-dotenv
+python-dotenv
